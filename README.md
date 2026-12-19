@@ -383,7 +383,7 @@ release pipeline — is done. Next up, tracked in the
 - **Accuracy** — `package.json#main/exports` resolution and monorepo/workspace
   awareness (the largest confirmed false-positive sources).
 - **More rules** — growing the rule set, prioritized by real-world reports.
-- **Editor client** — a packaged VS Code extension wrapping the existing LSP.
+- **Editor client** (shipped in vscode/) — a packaged VS Code extension wrapping the existing LSP. Marketplace publishing is next.
 - **Pattern engine** — Semgrep-style rules authored without writing Rust.
 
 Have an idea? Start a [Discussion](https://github.com/snowbros-labs/atlas/discussions).
